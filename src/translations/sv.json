@@ -1,0 +1,249 @@
+{
+  "common": {
+    "title": "Finskt elpris",
+    "description": "Realtidspriser för finsk el. Följ priser, hitta bästa bastutiden och spara pengar.",
+    "sauna_timer": "Bastutimer",
+    "savings_calculator": "Besparingskalkylator",
+    "blog": "Blogg",
+    "admin": "Admin",
+    "back_home": "Tillbaka till startsidan",
+    "loading": "Laddar...",
+    "vat_included": "Moms 25,5 % ingår",
+    "disclaimer": "Överföringsavgifter ingår ej"
+  },
+  "nav": {
+    "home": "Hem",
+    "blog": "Blogg",
+    "menu": "Meny",
+    "cities": "Städer",
+    "cities_total": "städer tillgängliga"
+  },
+  "hero": {
+    "title": "Elpris|just nu",
+    "subtitle": "Följ finska spotpriser i realtid och spara på din elräkning.",
+    "live_badge": "Elpriser i realtid",
+    "current_price": "Pris nu",
+    "daily_avg": "Dagsgenomsnitt",
+    "cheapest_window": "Billigaste 2h fönster",
+    "status": {
+      "cheap": "Billigt",
+      "moderate": "Måttligt",
+      "expensive": "Dyrt",
+      "updated_at": "Uppdaterad kl"
+    }
+  },
+  "home": {
+    "chart_title": "Timprisprognos",
+    "chart_subtitle": "Idag • c/kWh",
+    "chart_tooltip_price": "Pris",
+    "tomorrow_title": "Morgondagens priser",
+    "tomorrow_subtitle": "Imorgon • c/kWh",
+    "tomorrow_unavailable": "Morgondagens priser publiceras runt kl 14 (EET).",
+    "yesterday_up": "högre än igår",
+    "yesterday_down": "lägre än igår",
+    "yesterday_same": "samma som igår"
+  },
+  "calculator": {
+    "title": "Besparingskalkylator",
+    "annual_consumption": "Årlig förbrukning",
+    "estimated_savings": "Beräknad årlig besparing med spotpris",
+    "switch_button": "Byt till spotpris",
+    "fixed_price_disclaimer": "*Jämfört med {price} c/kWh fast pris."
+  },
+  "affiliates": {
+    "title": "Elavtalsjämförelse",
+    "empty": "Inga partners ännu.",
+    "button_text": "Jämför el",
+    "badges": {
+      "popular": "Populär",
+      "eco": "Ekologisk",
+      "cheap": "Prisvärd"
+    }
+  },
+  "disclaimer": "Priserna inkluderar moms (25,5 %) men exkluderar överförings-, skatte- eller serviceavgifter. Verifiera slutpriset med din leverantör.",
+  "footer": {
+    "description": "Finlands mest omfattande och vackraste spotprispårare. Vi hjälper dig spara på din elräkning med smarta verktyg.",
+    "services": "Tjänster",
+    "contact": "Kontaktinfo",
+    "contact_us": "Kontakta oss",
+    "rights": "Alla rättigheter förbehålles."
+  },
+  "sauna": {
+    "title": "När ska bastun värmas?",
+    "description": "Vi hittar det billigaste 2-timmarsfönstret åt dig idag.",
+    "best_time": "Bästa tid att värma",
+    "start": "Börjar kl",
+    "end": "Slutar kl",
+    "avg_price": "Genomsnittligt pris"
+  },
+  "blog": {
+    "title": "Energiblogg",
+    "subtitle": "Fördjupad kunskap om elmarknaden, spartips och guider.",
+    "read_more": "Läs mer",
+    "mock": {
+      "title": "Vad är spot-el?",
+      "excerpt": "Spot-el är ett elavtal där priset ändras varje timme enligt marknadspriset. Läs hur det fungerar och hur du kan spara."
+    }
+  },
+  "comparison": {
+    "title": "Jämför elavtal",
+    "subtitle": "Hitta den avtalstyp som passar din livsstil",
+    "spot": {
+      "title": "Spotpris",
+      "price": "Marknadspris",
+      "features": ["Billigast i längden", "Kräver aktiv uppföljning", "Miljövänlig timing"]
+    },
+    "fixed": {
+      "title": "Fast pris",
+      "price": "t.ex. 8,5 c/kWh",
+      "features": ["Förutsägbara räkningar", "Inget behov att övervaka", "Sinnesro"]
+    },
+    "hybrid": {
+      "title": "Hybrid",
+      "price": "Fast + Förbrukningseffekt",
+      "features": ["Lägre grundpris", "Belöning för bra timing", "Kombinerar båda världar"]
+    },
+    "select": "Jämför erbjudanden"
+  },
+  "newsletter": {
+    "title": "Håll dig informerad",
+    "subtitle": "Få veckovisa prisinsikter och spartips direkt till din inkorg.",
+    "placeholder": "din.email@exempel.se",
+    "button": "Prenumerera",
+    "success": "Tack för din prenumeration!",
+    "error": "Något gick fel. Försök igen."
+  },
+  "faq": {
+    "title": "Vanliga frågor",
+    "subtitle": "Allt du behöver veta om spot-el i Finland",
+    "items": [
+      {
+        "q": "Vad är spot-el?",
+        "a": "Spot-el är ett avtal där priset ändras varje timme baserat på Nord Pool-elbörsen. Det betyder att du betalar det verkliga marknadspriset istället för ett fast pris."
+      },
+      {
+        "q": "När är det billigast att använda el?",
+        "a": "Vanligtvis är de billigaste timmarna på natten mellan 01:00–05:00 och under helger. Vår bastutimer visar alltid dagens billigaste 2-timmarsfönster."
+      },
+      {
+        "q": "Hur mycket kan jag spara med spot-el?",
+        "a": "Finska hushåll sparar vanligtvis 10–30 % på sin elräkning genom att byta till spotpriser och anpassa tung förbrukning till billiga timmar."
+      },
+      {
+        "q": "Skiljer sig priset mellan städer?",
+        "a": "Nej, spotpriset är detsamma i hela Finland (FI-prisområde). Överföringsavgifterna varierar dock beroende på distributionsbolag och plats."
+      }
+    ]
+  },
+  "city": {
+    "title": "Elpris i {city}",
+    "subtitle": "Spara på din elräkning genom att följa spotpriser i realtid. Denna sida visar dagens och morgondagens spotpriser i {city}.",
+    "chart_title": "Prisutveckling i {city}",
+    "tip_title": "Tips:",
+    "tip_text": "När elen är under 5 c/kWh är det väldigt billigt. Som invånare i {city} kan du spara avsevärt genom att köra tvättmaskinen eller bastun under dessa timmar.",
+    "why_title": "Varför följa elpriser i {city}?",
+    "why_text": "Elpriset är detsamma i hela Finlands prisområde, men förbrukningsvanorna varierar. Många invånare i {city} har redan bytt till spot-el för att spara.",
+    "tip_heating": "Optimera uppvärmning: Om du bor i ett hus i {city} med elvärme ger det störst besparingar att flytta förbrukningen till billiga timmar.",
+    "tip_ev": "Ladda elbilen: De billigaste timmarna är vanligtvis på natten mellan 01:00–05:00.",
+    "tip_peak": "Undvik toppar: De dyraste timmarna är vanligtvis vardagsmorgnar 08:00–10:00 och tidig kväll 17:00–19:00."
+  },
+  "dark_mode": {
+    "light": "Ljust",
+    "dark": "Mörkt",
+    "system": "System"
+  },
+  "consent": {
+    "title": "Vi värdesätter din integritet",
+    "description": "Vi använder cookies för att förbättra din upplevelse, analysera trafik och visa relevanta annonser. Du kan anpassa dina inställningar nedan.",
+    "accept_all": "Acceptera alla",
+    "reject_all": "Avvisa alla",
+    "customize": "Anpassa",
+    "save_preferences": "Spara inställningar",
+    "necessary": "Nödvändiga",
+    "necessary_desc": "Krävs för att webbplatsen ska fungera korrekt.",
+    "analytics": "Analys",
+    "analytics_desc": "Hjälper oss förstå hur besökare använder webbplatsen.",
+    "advertising": "Annonsering",
+    "advertising_desc": "Visa personliga annonser baserat på dina intressen."
+  },
+  "legal": {
+    "privacy": "Integritetspolicy",
+    "terms": "Användarvillkor"
+  },
+  "provider_table": {
+    "title": "Jämför elleverantörer",
+    "subtitle": "Hitta det bästa elavtalet. Vi jämför priser, månadsavgifter och avtalsvillkor från Finlands största elleverantörer.",
+    "all": "Alla",
+    "provider": "Leverantör",
+    "type": "Typ",
+    "price": "Pris",
+    "monthly_fee": "Månadsavgift",
+    "contract": "Avtal",
+    "rating": "Betyg",
+    "compare": "Jämför",
+    "month": "mån",
+    "months": "månader",
+    "no_contract": "Inget avtal",
+    "disclaimer": "Priserna är vägledande och kan variera. Länkarna är affiliatelänkar — vi kan tjäna provision utan extra kostnad för dig."
+  },
+  "exit_popup": {
+    "title": "Vänta! Spara upp till 200 €/år",
+    "subtitle": "Jämför elavtal innan du går — byte tar bara 5 minuter.",
+    "dismiss": "Nej tack, jag betalar hellre mer"
+  },
+  "city_search": {
+    "title": "Elpris per stad",
+    "subtitle": "Samma spotpris i hela Finland — olika användningstips för din stad.",
+    "placeholder": "Sök efter en stad...",
+    "popular": "Populära städer",
+    "residents": "invånare",
+    "no_results": "Ingen stad hittades. Prova ett annat namn.",
+    "navigate": "navigera",
+    "select": "välj"
+  },
+  "premium": {
+    "badge": "Premium",
+    "title": "Lås upp full prisintelligens",
+    "subtitle": "Ligga steget före marknaden med realtidsvarningar, historiska trender och annonsfri upplevelse.",
+    "monthly": "Månadsvis",
+    "yearly": "Årsvis",
+    "plan_free": "Gratis",
+    "plan_premium": "Premium",
+    "forever": "för alltid",
+    "per_month": "mån",
+    "year": "år",
+    "popular": "Mest populär",
+    "subscribe": "Starta Premium",
+    "current_plan": "Nuvarande plan",
+    "secure": "Säker betalning",
+    "cancel_anytime": "Avsluta när som helst",
+    "guarantee": "14 dagars pengarna tillbaka",
+    "features": {
+      "today_prices": "Dagens timpriser",
+      "basic_chart": "Grundläggande prisdiagram",
+      "one_alert": "1 prisvarning",
+      "weekly_digest": "Veckovis e-postsammanfattning",
+      "ads": "Annonser visas",
+      "all_free": "Allt i Gratis",
+      "history_30": "30 dagars prishistorik",
+      "unlimited_alerts": "Obegränsade prisvarningar",
+      "daily_digest": "Daglig e-postsammanfattning",
+      "no_ads": "Inga annonser",
+      "priority_support": "Prioriterad support"
+    },
+    "highlight_alerts": "Smarta varningar",
+    "highlight_alerts_desc": "Få meddelande när elpriset sjunker under ditt tröskelvärde.",
+    "highlight_history": "Prishistorik",
+    "highlight_history_desc": "30-dagars trender för att planera din elanvändning.",
+    "highlight_digest": "Daglig sammanfattning",
+    "highlight_digest_desc": "Vacker e-postsammanfattning av dagens priser varje morgon."
+  },
+  "alerts": {
+    "title": "Prisvarningar",
+    "subtitle": "Få meddelande när priset sjunker",
+    "enable": "Aktivera aviseringar",
+    "active": "Varningar aktiva",
+    "unsubscribe": "Stäng av",
+    "not_supported": "Push-aviseringar stöds inte i denna webbläsare."
+  }
+}

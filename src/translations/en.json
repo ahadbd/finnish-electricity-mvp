@@ -1,0 +1,249 @@
+{
+  "common": {
+    "title": "Finnish Electricity Prices",
+    "description": "Real-time spot prices for Finnish electricity. Track prices, find the best time for sauna, and save money.",
+    "sauna_timer": "Sauna Timer",
+    "savings_calculator": "Savings Calculator",
+    "blog": "Blog",
+    "admin": "Admin",
+    "back_home": "Back to Home",
+    "loading": "Loading...",
+    "vat_included": "VAT 25.5% included",
+    "disclaimer": "Transmission fees not included"
+  },
+  "nav": {
+    "home": "Home",
+    "blog": "Blog",
+    "menu": "Menu",
+    "cities": "Cities",
+    "cities_total": "cities available"
+  },
+  "hero": {
+    "title": "Electricity Price|Now",
+    "subtitle": "Track Finnish spot prices in real-time and save on your electricity bill.",
+    "live_badge": "Live Electricity Prices",
+    "current_price": "Price now",
+    "daily_avg": "Daily average",
+    "cheapest_window": "Cheapest 2h window",
+    "status": {
+      "cheap": "Cheap",
+      "moderate": "Moderate",
+      "expensive": "Expensive",
+      "updated_at": "Updated at"
+    }
+  },
+  "home": {
+    "chart_title": "Hourly Price Forecast",
+    "chart_subtitle": "Today • c/kWh",
+    "chart_tooltip_price": "Price",
+    "tomorrow_title": "Tomorrow's Prices",
+    "tomorrow_subtitle": "Tomorrow • c/kWh",
+    "tomorrow_unavailable": "Tomorrow's prices are published around 14:00 EET daily.",
+    "yesterday_up": "higher than yesterday",
+    "yesterday_down": "lower than yesterday",
+    "yesterday_same": "same as yesterday"
+  },
+  "calculator": {
+    "title": "Savings Calculator",
+    "annual_consumption": "Annual Consumption",
+    "estimated_savings": "Estimated annual savings with spot price",
+    "switch_button": "Switch to spot price",
+    "fixed_price_disclaimer": "*Compared to {price} c/kWh fixed price."
+  },
+  "affiliates": {
+    "title": "Electricity Plan Comparison",
+    "empty": "No partners yet.",
+    "button_text": "Compare Electricity",
+    "badges": {
+      "popular": "Popular",
+      "eco": "Ecological",
+      "cheap": "Affordable"
+    }
+  },
+  "disclaimer": "Prices include VAT (25.5%) but exclude transfer, tax, or service fees. Verify final price with your supplier.",
+  "footer": {
+    "description": "Finland's most comprehensive and beautiful spot price tracker. We help you save on your electricity bill with smart tools.",
+    "services": "Services",
+    "contact": "Contact info",
+    "contact_us": "Contact us",
+    "rights": "All rights reserved."
+  },
+  "sauna": {
+    "title": "When to heat the sauna?",
+    "description": "We find the cheapest 2-hour window for you today.",
+    "best_time": "Best time to heat",
+    "start": "Starting at",
+    "end": "Ending at",
+    "avg_price": "Average price"
+  },
+  "blog": {
+    "title": "Energy Blog",
+    "subtitle": "In-depth knowledge of the electricity market, savings tips and guides.",
+    "read_more": "Read more",
+    "mock": {
+      "title": "What is spot electricity?",
+      "excerpt": "Spot electricity is an electricity contract where the price changes hourly according to the electricity market. Read how it works and how you can save."
+    }
+  },
+  "comparison": {
+    "title": "Compare Electricity Plans",
+    "subtitle": "Find the contract type that fits your lifestyle",
+    "spot": {
+      "title": "Spot Price",
+      "price": "Market price",
+      "features": ["Cheapest in the long run", "Requires active monitoring", "Environmentally friendly timing"]
+    },
+    "fixed": {
+      "title": "Fixed Price",
+      "price": "e.g. 8.5 c/kWh",
+      "features": ["Predictable bills", "No need to monitor usage", "Peace of mind"]
+    },
+    "hybrid": {
+      "title": "Hybrid",
+      "price": "Fixed + Consumption effect",
+      "features": ["Lower base price", "Reward for good timing", "Combines both worlds"]
+    },
+    "select": "Compare Deals"
+  },
+  "newsletter": {
+    "title": "Stay Informed",
+    "subtitle": "Get weekly price insights and savings tips straight to your inbox.",
+    "placeholder": "your.email@example.com",
+    "button": "Subscribe",
+    "success": "Thank you for subscribing!",
+    "error": "Something went wrong. Please try again."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about spot electricity in Finland",
+    "items": [
+      {
+        "q": "What is spot electricity?",
+        "a": "Spot electricity is a contract where the price changes every hour based on the Nord Pool electricity exchange. This means you pay the real market price instead of a fixed rate."
+      },
+      {
+        "q": "When is the cheapest time to use electricity?",
+        "a": "Typically, the cheapest hours are at night between 01:00–05:00 and during weekends. Our Sauna Timer always shows you the cheapest 2-hour window for today."
+      },
+      {
+        "q": "How much can I save with spot electricity?",
+        "a": "Finnish households typically save 10–30% on their electricity bill by switching to spot pricing and timing heavy usage to cheap hours."
+      },
+      {
+        "q": "Does the price differ by city?",
+        "a": "No, the spot price is the same across all of Finland (FI price area). However, transfer fees vary by distribution company and location."
+      }
+    ]
+  },
+  "city": {
+    "title": "Electricity price in {city}",
+    "subtitle": "Save on your electricity bill by tracking spot prices in real-time. This page shows today's and tomorrow's spot prices in {city}.",
+    "chart_title": "Price development in {city}",
+    "tip_title": "Tip:",
+    "tip_text": "When electricity is below 5 c/kWh, it's very cheap. As a {city} resident, you can save significantly by running your washing machine or sauna during these hours.",
+    "why_title": "Why track electricity prices in {city}?",
+    "why_text": "The electricity price is the same across Finland's price area, but consumption habits vary. Many residents in {city} have already switched to spot electricity to save on costs.",
+    "tip_heating": "Optimize heating: If you live in a house in {city} with electric heating, shifting usage to cheap hours provides the biggest savings.",
+    "tip_ev": "Charge your EV: The cheapest hours are usually at night between 01:00–05:00.",
+    "tip_peak": "Avoid peaks: The most expensive hours are typically weekday mornings 08:00–10:00 and early evenings 17:00–19:00."
+  },
+  "dark_mode": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "consent": {
+    "title": "We value your privacy",
+    "description": "We use cookies to improve your experience, analyze traffic, and show relevant ads. You can customize your preferences below.",
+    "accept_all": "Accept all",
+    "reject_all": "Reject all",
+    "customize": "Customize",
+    "save_preferences": "Save preferences",
+    "necessary": "Necessary",
+    "necessary_desc": "Required for the site to function properly.",
+    "analytics": "Analytics",
+    "analytics_desc": "Help us understand how visitors use the site.",
+    "advertising": "Advertising",
+    "advertising_desc": "Show personalized ads based on your interests."
+  },
+  "legal": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "provider_table": {
+    "title": "Compare Electricity Providers",
+    "subtitle": "Find the best electricity deal. We compare prices, monthly fees, and contract terms from Finland's top providers.",
+    "all": "All",
+    "provider": "Provider",
+    "type": "Type",
+    "price": "Price",
+    "monthly_fee": "Monthly fee",
+    "contract": "Contract",
+    "rating": "Rating",
+    "compare": "Compare",
+    "month": "mo",
+    "months": "months",
+    "no_contract": "No contract",
+    "disclaimer": "Prices are indicative and may vary. Links are affiliate links — we may earn a commission at no extra cost to you."
+  },
+  "exit_popup": {
+    "title": "Wait! Save up to €200/year",
+    "subtitle": "Compare electricity deals before you go — switching takes just 5 minutes.",
+    "dismiss": "No thanks, I'll pay more"
+  },
+  "city_search": {
+    "title": "Electricity Prices by City",
+    "subtitle": "Same spot price across Finland — different usage tips for your city.",
+    "placeholder": "Search for a city...",
+    "popular": "Popular cities",
+    "residents": "residents",
+    "no_results": "No city found. Try a different name.",
+    "navigate": "navigate",
+    "select": "select"
+  },
+  "premium": {
+    "badge": "Premium",
+    "title": "Unlock Full Price Intelligence",
+    "subtitle": "Get ahead of the market with real-time alerts, historical trends, and ad-free experience.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "plan_free": "Free",
+    "plan_premium": "Premium",
+    "forever": "forever",
+    "per_month": "mo",
+    "year": "yr",
+    "popular": "Most Popular",
+    "subscribe": "Start Premium",
+    "current_plan": "Current plan",
+    "secure": "Secure payment",
+    "cancel_anytime": "Cancel anytime",
+    "guarantee": "14-day money-back",
+    "features": {
+      "today_prices": "Today's hourly prices",
+      "basic_chart": "Basic price chart",
+      "one_alert": "1 price alert",
+      "weekly_digest": "Weekly email digest",
+      "ads": "Display ads",
+      "all_free": "Everything in Free",
+      "history_30": "30-day price history",
+      "unlimited_alerts": "Unlimited price alerts",
+      "daily_digest": "Daily email digest",
+      "no_ads": "No advertisements",
+      "priority_support": "Priority support"
+    },
+    "highlight_alerts": "Smart Alerts",
+    "highlight_alerts_desc": "Get notified when electricity price drops below your threshold.",
+    "highlight_history": "Price History",
+    "highlight_history_desc": "30-day trends to help you plan your electricity usage.",
+    "highlight_digest": "Daily Digest",
+    "highlight_digest_desc": "Beautiful email summary of today's prices every morning."
+  },
+  "alerts": {
+    "title": "Price Alerts",
+    "subtitle": "Get notified when the price drops",
+    "enable": "Enable Notifications",
+    "active": "Alerts active",
+    "unsubscribe": "Turn off",
+    "not_supported": "Push notifications are not supported in this browser."
+  }
+}

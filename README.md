@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🇫🇮⚡ Finnish Electricity MVP
 
-## Getting Started
+Real-time Finnish electricity price tracker with affiliate monetization, admin dashboard, blog, SEO, and GDPR compliance.
 
-First, run the development server:
+## 🚀 Quick Start
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. **Clone & Install**
+   ```bash
+   git clone https://github.com/ahadbd/finnish-electricity-mvp.git
+   cd finnish-electricity-mvp
+   npm install
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Environment Setup**
+   ```bash
+   cp .env.example .env.local
+   # Edit .env.local with your values
+   ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Database Setup**
+   ```bash
+   npx prisma generate
+   npx prisma migrate dev --name init_mvp
+   npx ts-node prisma/seed.ts
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. **Run Locally**
+   ```bash
+   npm run dev
+   # Visit: http://localhost:3000
+   # Admin: http://localhost:3000/admin/login (admin@local.fi / Admin123!)
+   ```
 
-## Learn More
+## 📦 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework**: Next.js 16+ App Router
+- **Database**: PostgreSQL + Prisma ORM
+- **Auth**: NextAuth.js v5 (Credentials)
+- **Styling**: Tailwind CSS 4 + next-themes (Dark Mode)
+- **Charts**: Recharts
+- **Email**: Resend + React Email
+- **Analytics**: Vercel Analytics + Speed Insights + Sentry
+- **Payments**: Stripe (subscriptions)
+- **SEO**: Dynamic metadata, JSON-LD, sitemaps
+- **Deployment**: Vercel (Edge Functions + Cron Jobs)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔑 Environment Variables
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+See `.env.example` for all required variables. Key ones:
+- `DATABASE_URL`: PostgreSQL connection string
+- `NEXTAUTH_SECRET`: Generate with `openssl rand -base64 32`
+- `RESEND_API_KEY`: Email service
+- `STRIPE_SECRET_KEY`: Payment processing
+- `CRON_SECRET`: Protect cron endpoints
 
-## Deploy on Vercel
+## 🗄️ Database Schema
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+16 tables including:
+- `User`, `Provider`, `Post`, `AdSlot`, `SiteConfig`
+- `ClickLog`, `PriceSnapshot`, `UserPreference`
+- `GSCAnalytics`, `UptimeMonitor`, `ConsentLog`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛡️ Compliance
+
+- GDPR-ready: hashed IPs, consent logging, data export endpoints
+- Finnish pricing: 25.5% VAT included in all displays
+- Disclaimer: Clear notice about transmission fees not included
+
+## 🌍 Deployment
+
+1. Push to GitHub main branch
+2. Connect repo to Vercel
+3. Add environment variables in Vercel dashboard
+4. Deploy! Cron jobs auto-register via `vercel.json`
+
+## 📈 Monitoring
+
+- **Uptime**: UptimeRobot API sync (5-min intervals)
+- **Performance**: Vercel Speed Insights + Web Vitals widget
+- **Errors**: Sentry integration with source maps
+- **SEO**: GSC API sync for query analytics
+
+## 🤝 Contributing
+
+1. Fork the repo
+2. Create feature branch: `git checkout -b feature/amazing-feature`
+3. Commit changes: `git commit -m 'Add amazing feature'`
+4. Push: `git push origin feature/amazing-feature`
+5. Open Pull Request
+
+## 📄 License
+
+MIT License - see [LICENSE](LICENSE) file.
+
+---
+
+Built with ❤️ for the Finnish energy market. 🇫🇮⚡

@@ -1,0 +1,249 @@
+{
+  "common": {
+    "title": "Sähkön hinta Suomessa",
+    "description": "Reaaliaikainen pörssisähkön hinta Suomessa. Seuraa hintoja, löydä paras saunahetki ja säästä rahaa.",
+    "sauna_timer": "Saunalaskuri",
+    "savings_calculator": "Säästölaskuri",
+    "blog": "Blogi",
+    "admin": "Ylläpito",
+    "back_home": "Takaisin etusivulle",
+    "loading": "Ladataan...",
+    "vat_included": "ALV 25,5 % sisältyy",
+    "disclaimer": "Siirtomaksuja ei ole huomioitu"
+  },
+  "nav": {
+    "home": "Etusivu",
+    "blog": "Blogi",
+    "menu": "Valikko",
+    "cities": "Kaupungit",
+    "cities_total": "kaupunkia saatavilla"
+  },
+  "hero": {
+    "title": "Sähkön hinta|nyt",
+    "subtitle": "Seuraa pörssisähkön hintaa reaaliajassa ja säästä sähkölaskussasi.",
+    "live_badge": "Reaaliaikaiset sähköhinnat",
+    "current_price": "Hinta nyt",
+    "daily_avg": "Päivän keskiarvo",
+    "cheapest_window": "Halvin 2h ikkuna",
+    "status": {
+      "cheap": "Halpa",
+      "moderate": "Kohtalainen",
+      "expensive": "Kallis",
+      "updated_at": "Päivitetty klo"
+    }
+  },
+  "home": {
+    "chart_title": "Tuntihintaennuste",
+    "chart_subtitle": "Tänään • snt/kWh",
+    "chart_tooltip_price": "Hinta",
+    "tomorrow_title": "Huomisen hinnat",
+    "tomorrow_subtitle": "Huomenna • snt/kWh",
+    "tomorrow_unavailable": "Huomisen hinnat julkaistaan noin klo 14 (EET).",
+    "yesterday_up": "korkeampi kuin eilen",
+    "yesterday_down": "matalampi kuin eilen",
+    "yesterday_same": "sama kuin eilen"
+  },
+  "calculator": {
+    "title": "Säästölaskuri",
+    "annual_consumption": "Vuosikulutus",
+    "estimated_savings": "Arvioitu vuosisäästö pörssisähköllä",
+    "switch_button": "Vaihda pörssisähköön",
+    "fixed_price_disclaimer": "*Verrattuna {price} snt/kWh kiinteään hintaan."
+  },
+  "affiliates": {
+    "title": "Sähkösopimusvertailu",
+    "empty": "Ei kumppaneita vielä.",
+    "button_text": "Vertaile sähköä",
+    "badges": {
+      "popular": "Suosittu",
+      "eco": "Ekologinen",
+      "cheap": "Edullinen"
+    }
+  },
+  "disclaimer": "Hinnat sisältävät ALV:n (25,5 %) mutta eivät sisällä siirtomaksua, sähköveroa tai palvelumaksuja. Tarkista lopullinen hinta sähkötoimittajaltasi.",
+  "footer": {
+    "description": "Suomen kattavin ja kaunein pörssisähkön hintaseuranta. Autamme sinua säästämään sähkölaskussasi älykkäillä työkaluilla.",
+    "services": "Palvelut",
+    "contact": "Yhteystiedot",
+    "contact_us": "Ota yhteyttä",
+    "rights": "Kaikki oikeudet pidätetään."
+  },
+  "sauna": {
+    "title": "Milloin lämmittää sauna?",
+    "description": "Löydämme sinulle halvimman 2 tunnin ikkunan tänään.",
+    "best_time": "Paras aika lämmittää",
+    "start": "Alkaa klo",
+    "end": "Päättyy klo",
+    "avg_price": "Keskihinta"
+  },
+  "blog": {
+    "title": "Energiablogi",
+    "subtitle": "Syvällistä tietoa sähkömarkkinoista, säästövinkkejä ja oppaita.",
+    "read_more": "Lue lisää",
+    "mock": {
+      "title": "Mitä on pörssisähkö?",
+      "excerpt": "Pörssisähkö on sähkösopimus, jossa sähkön hinta vaihtuu tunneittain sähköpörssin mukaan. Lue miten se toimii ja miten voit säästää."
+    }
+  },
+  "comparison": {
+    "title": "Vertaile sähkösopimuksia",
+    "subtitle": "Löydä elämäntyyliisi sopiva sopimustyyppi",
+    "spot": {
+      "title": "Pörssisähkö",
+      "price": "Markkinahinta",
+      "features": ["Pitkällä aikavälillä halvin", "Vaatii aktiivista seurantaa", "Ympäristöystävällinen ajoitus"]
+    },
+    "fixed": {
+      "title": "Määräaikainen",
+      "price": "esim. 8,5 snt/kWh",
+      "features": ["Ennustettavat laskut", "Ei tarvetta seurantaan", "Mielenrauhaa"]
+    },
+    "hybrid": {
+      "title": "Kulutusvaikutus",
+      "price": "Kiinteä + vaikutus",
+      "features": ["Pienempi perushinta", "Palkitsee hyvästä ajoituksesta", "Yhdistää molemmat"]
+    },
+    "select": "Vertaile tarjouksia"
+  },
+  "newsletter": {
+    "title": "Pysy ajan tasalla",
+    "subtitle": "Saat viikoittain hintakatsauksen ja säästövinkkejä suoraan sähköpostiisi.",
+    "placeholder": "sinun.email@esimerkki.fi",
+    "button": "Tilaa",
+    "success": "Kiitos tilauksestasi!",
+    "error": "Jokin meni pieleen. Yritä uudelleen."
+  },
+  "faq": {
+    "title": "Usein kysytyt kysymykset",
+    "subtitle": "Kaikki mitä sinun tulee tietää pörssisähköstä Suomessa",
+    "items": [
+      {
+        "q": "Mitä on pörssisähkö?",
+        "a": "Pörssisähkö on sopimus, jossa hinta vaihtuu tunneittain Nord Pool -sähköpörssin mukaan. Maksat siis todellisen markkinahinnan kiinteän hinnan sijaan."
+      },
+      {
+        "q": "Milloin sähkö on halvimmillaan?",
+        "a": "Tyypillisesti halvimmat tunnit ovat yöllä klo 01–05 ja viikonloppuisin. Saunalaskurimme näyttää aina päivän halvimman 2 tunnin ikkunan."
+      },
+      {
+        "q": "Paljonko voin säästää pörssisähköllä?",
+        "a": "Suomalaiset kotitaloudet säästävät tyypillisesti 10–30 % sähkölaskustaan vaihtamalla pörssisähköön ja ajoittamalla raskaan kulutuksen halvoille tunneille."
+      },
+      {
+        "q": "Eroaako hinta kaupungeittain?",
+        "a": "Ei, spot-hinta on sama koko Suomessa (FI-hinta-alue). Siirtomaksut kuitenkin vaihtelevat jakeluyhtiön ja sijainnin mukaan."
+      }
+    ]
+  },
+  "city": {
+    "title": "Sähkön hinta {city}",
+    "subtitle": "Säästä sähkölaskussasi seuraamalla pörssisähkön hintaa reaaliajassa. Tällä sivulla näet pörssisähkön hinnan tänään ja huomenna paikassa {city}.",
+    "chart_title": "Sähkön hintakehitys kohteessa {city}",
+    "tip_title": "Vinkki:",
+    "tip_text": "Kun sähkö on alle 5 snt/kWh, se on erittäin halpaa. {city}n asukkaana voit säästää merkittävästi siirtämällä pesukoneen tai saunan käytön näille tunneille.",
+    "why_title": "Miksi seurata sähkön hintaa paikassa {city}?",
+    "why_text": "Sähkön hinta on sama koko Suomen hinta-alueella, mutta kulutustottumukset vaihtelevat. Paikassa {city} monet ovat jo siirtyneet pörssisähköön säästääkseen kuluissa.",
+    "tip_heating": "Optimoi lämmitys: Jos asut paikassa {city} omakotitalossa, sähkölämmityksen ohjaus halvoille tunneille tuo suurimmat säästöt.",
+    "tip_ev": "Lataa sähköauto: Halvimmat tunnit ovat usein yöllä klo 01–05 välillä.",
+    "tip_peak": "Vältä piikkejä: Kalleimmat tunnit ovat yleensä arkiaamuisin klo 08–10 ja alkuillasta klo 17–19."
+  },
+  "dark_mode": {
+    "light": "Vaalea",
+    "dark": "Tumma",
+    "system": "Järjestelmä"
+  },
+  "consent": {
+    "title": "Arvostamme yksityisyyttäsi",
+    "description": "Käytämme evästeitä parantaaksemme kokemustasi, analysoidaksemme liikennettä ja näyttääksemme relevantteja mainoksia. Voit mukauttaa asetuksiasi alla.",
+    "accept_all": "Hyväksy kaikki",
+    "reject_all": "Hylkää kaikki",
+    "customize": "Mukauta",
+    "save_preferences": "Tallenna asetukset",
+    "necessary": "Välttämättömät",
+    "necessary_desc": "Tarvitaan sivuston toimintaan.",
+    "analytics": "Analytiikka",
+    "analytics_desc": "Auttaa meitä ymmärtämään miten kävijät käyttävät sivustoa.",
+    "advertising": "Mainonta",
+    "advertising_desc": "Näytä kiinnostuksiisi perustuvia mainoksia."
+  },
+  "legal": {
+    "privacy": "Tietosuojakäytäntö",
+    "terms": "Käyttöehdot"
+  },
+  "provider_table": {
+    "title": "Vertaa sähköyhtiöitä",
+    "subtitle": "Löydä paras sähkösopimus. Vertaamme hintoja, kuukausimaksuja ja sopimusehtoja Suomen suurimmilta sähköyhtiöiltä.",
+    "all": "Kaikki",
+    "provider": "Yhtiö",
+    "type": "Tyyppi",
+    "price": "Hinta",
+    "monthly_fee": "Kuukausimaksu",
+    "contract": "Sopimus",
+    "rating": "Arvosana",
+    "compare": "Vertaa",
+    "month": "kk",
+    "months": "kuukautta",
+    "no_contract": "Ei sopimusta",
+    "disclaimer": "Hinnat ovat suuntaa-antavia ja voivat vaihdella. Linkit ovat kumppanilinkkejä — saatamme saada provision ilman lisäkustannuksia sinulle."
+  },
+  "exit_popup": {
+    "title": "Odota! Säästä jopa 200 €/vuosi",
+    "subtitle": "Vertaa sähkösopimuksia ennen kuin lähdet — vaihto kestää vain 5 minuuttia.",
+    "dismiss": "Ei kiitos, maksan mieluummin enemmän"
+  },
+  "city_search": {
+    "title": "Sähkön hinta kaupungeittain",
+    "subtitle": "Sama spot-hinta koko Suomessa — erilaiset käyttövinkit kaupungillesi.",
+    "placeholder": "Hae kaupunkia...",
+    "popular": "Suositut kaupungit",
+    "residents": "asukasta",
+    "no_results": "Kaupunkia ei löytynyt. Kokeile toista nimeä.",
+    "navigate": "navigoi",
+    "select": "valitse"
+  },
+  "premium": {
+    "badge": "Premium",
+    "title": "Avaa täysi hintatieto",
+    "subtitle": "Pysy markkinoiden edellä reaaliaikaisilla hälytyksillä, historiatiedoilla ja mainoksettomalla kokemuksella.",
+    "monthly": "Kuukausittain",
+    "yearly": "Vuosittain",
+    "plan_free": "Ilmainen",
+    "plan_premium": "Premium",
+    "forever": "ikuisesti",
+    "per_month": "kk",
+    "year": "v",
+    "popular": "Suosituin",
+    "subscribe": "Aloita Premium",
+    "current_plan": "Nykyinen paketti",
+    "secure": "Turvallinen maksu",
+    "cancel_anytime": "Peruuta milloin vain",
+    "guarantee": "14 päivän rahat takaisin",
+    "features": {
+      "today_prices": "Tämän päivän tuntihinnat",
+      "basic_chart": "Perushintakaavio",
+      "one_alert": "1 hintahälytys",
+      "weekly_digest": "Viikottainen sähköpostiyhteenveto",
+      "ads": "Mainoksia näytetään",
+      "all_free": "Kaikki ilmaisen paketin ominaisuudet",
+      "history_30": "30 päivän hintahistoria",
+      "unlimited_alerts": "Rajattomat hintahälytykset",
+      "daily_digest": "Päivittäinen sähköpostiyhteenveto",
+      "no_ads": "Ei mainoksia",
+      "priority_support": "Ensisijainen tuki"
+    },
+    "highlight_alerts": "Älykkäät hälytykset",
+    "highlight_alerts_desc": "Saat ilmoituksen kun sähkön hinta laskee alle kynnysarvon.",
+    "highlight_history": "Hintahistoria",
+    "highlight_history_desc": "30 päivän trendit auttavat suunnittelemaan sähkönkäyttöäsi.",
+    "highlight_digest": "Päivittäinen yhteenveto",
+    "highlight_digest_desc": "Kaunis sähköpostiyhteenveto päivän hinnoista joka aamu."
+  },
+  "alerts": {
+    "title": "Hintahälytykset",
+    "subtitle": "Saat ilmoituksen kun hinta laskee",
+    "enable": "Ota hälytykset käyttöön",
+    "active": "Hälytykset aktiiviset",
+    "unsubscribe": "Poista käytöstä",
+    "not_supported": "Push-ilmoituksia ei tueta tässä selaimessa."
+  }
+}
